@@ -4,7 +4,7 @@ from ultralytics import YOLO
 import cvzone
 import logging
 from pathlib import Path
-from typing import Tuple, Optional
+from typing import Tuple
 
 
 class Detector:
@@ -134,7 +134,7 @@ class Detector:
             colorB=(0, 0, 0),  # Black border
         )
 
-    def process_frame(self, frame: np.ndarray) -> Tuple[np.ndarray, Optional[str]]:
+    def process_frame(self, frame: np.ndarray) -> Tuple[np.ndarray, list[str]]:
         """
         Process a video frame to detect fire and smoke with enhanced visualization.
 
@@ -142,13 +142,13 @@ class Detector:
             frame (np.ndarray): Input frame
 
         Returns:
-            tuple: (processed_frame, detection: str)
+            tuple: (processed_frame, detections: list[str])
         """
         try:
             frame = self.resize_frame(frame)
             results = self.model(
                 frame, iou=self.iou_threshold, conf=self.min_confidence)
-            detection = None
+            detections: list[str] = []
 
             if results and len(results[0].boxes) > 0:
                 boxes = results[0].boxes.xyxy.cpu().numpy().astype(int)
@@ -164,31 +164,30 @@ class Detector:
                 for box, class_id, confidence in zip(boxes, class_ids, confidences):
                     class_name = self.names[class_id]
 
-                    # Update overall detection status
-                    if detection is None:  # Only update if not already set
-                        if "fire" == class_name.lower() and confidence >= self.min_confidence:
-                            detection = "Fire"
-                        elif "smoke" == class_name.lower() and confidence >= self.smoke_confidence:
-                            detection = "Smoke"
+                    # Collect all validated detections per frame
+                    if "fire" == class_name.lower() and confidence >= self.min_confidence:
+                        detections.append("Fire")
+                    elif "smoke" == class_name.lower() and confidence >= self.smoke_confidence:
+                        detections.append("Smoke")
 
                     self.draw_detection(frame, box, class_name, confidence)
 
             # Add frame metadata
-            self._add_frame_info(frame, detection)
+            self._add_frame_info(frame, detections)
 
-            return frame, detection
+            return frame, detections
 
         except Exception as e:
             self.logger.error(f"Error processing frame: {e}")
-            return frame, None
+            return frame, []
 
-    def _add_frame_info(self, frame: np.ndarray, detection: Optional[str]) -> None:
+    def _add_frame_info(self, frame: np.ndarray, detections: list[str]) -> None:
         """
         Add frame information overlay.
 
         Args:
             frame (np.ndarray): Input frame
-            detection (Optional[str]): Current detection status
+            detections (list[str]): Current frame detections
         """
         height, width = frame.shape[:2]
 
@@ -200,8 +199,13 @@ class Detector:
         cv2.addWeighted(overlay, 0.2, frame[height-overlay_height:height, 0:width], 0.8, 0,
                         frame[height-overlay_height:height, 0:width])
 
-        # Add status text
-        status_text = f"Status: {detection if detection else 'No Detection'}"
+        # Add status text with all frame detections
+        fire_count = detections.count("Fire")
+        smoke_count = detections.count("Smoke")
+        if detections:
+            status_text = f"Status: Fire={fire_count}, Smoke={smoke_count}"
+        else:
+            status_text = "Status: No Detection"
         cv2.putText(frame, status_text, (10, height-15),
                     cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
 

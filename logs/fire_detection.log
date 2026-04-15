@@ -1,0 +1,787 @@
+2026-03-30 18:08:45 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-30 18:08:45 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-30 18:08:45 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-30 18:08:45 - __main__ - INFO - Initialized notification services
+2026-03-30 18:08:45 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-30 18:08:45 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-30 18:08:45 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11\data\police_car_fire_ccvt.mp4
+2026-03-30 18:09:09 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-30 18:09:09 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-30 18:09:31 - __main__ - INFO - \u2705 Video processing completed
+2026-03-30 18:09:31 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-30 18:12:41 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-30 18:12:41 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-30 18:12:41 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-30 18:12:41 - __main__ - INFO - Initialized notification services
+2026-03-30 18:12:41 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-30 18:12:41 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-30 18:12:41 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11\data\police_car_fire_ccvt.mp4
+2026-03-30 18:13:04 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-30 18:13:04 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-30 18:13:28 - __main__ - INFO - \u2705 Video processing completed
+2026-03-30 18:13:28 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 00:14:01 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 00:14:01 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 00:14:01 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 00:14:01 - __main__ - INFO - Initialized notification services
+2026-03-31 00:14:01 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 00:14:01 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 00:14:01 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 00:14:02 - __main__ - CRITICAL - \U0001f6a8 Critical system failure: OpenCV(4.10.0) D:\a\opencv-python\opencv-python\opencv\modules\highgui\src\window.cpp:1301: error: (-2:Unspecified error) The function is not implemented. Rebuild the library with Windows, GTK+ 2.x or Cocoa support. If you are on Ubuntu or Debian, install libgtk2.0-dev and pkg-config, then re-run cmake or configure script in function 'cvShowImage'
+
+2026-03-31 00:14:37 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 00:14:37 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 00:14:37 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 00:14:37 - __main__ - INFO - Initialized notification services
+2026-03-31 00:14:37 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 00:14:37 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 00:14:37 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 00:14:37 - __main__ - CRITICAL - \U0001f6a8 Critical system failure: OpenCV(4.10.0) D:\a\opencv-python\opencv-python\opencv\modules\highgui\src\window.cpp:1301: error: (-2:Unspecified error) The function is not implemented. Rebuild the library with Windows, GTK+ 2.x or Cocoa support. If you are on Ubuntu or Debian, install libgtk2.0-dev and pkg-config, then re-run cmake or configure script in function 'cvShowImage'
+
+2026-03-31 00:27:27 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 00:27:27 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 00:27:27 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 00:27:27 - __main__ - INFO - Initialized notification services
+2026-03-31 00:27:27 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 00:27:27 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 00:27:27 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 00:28:22 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 00:28:22 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-31 00:29:05 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 00:29:05 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 00:29:24 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 00:29:24 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 00:29:24 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 00:29:24 - __main__ - INFO - Initialized notification services
+2026-03-31 00:29:24 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 00:29:24 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 00:29:24 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 00:31:30 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 00:31:30 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 08:36:59 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 08:36:59 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 08:36:59 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 08:36:59 - __main__ - INFO - Initialized notification services
+2026-03-31 08:36:59 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 08:36:59 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 08:36:59 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 08:37:42 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 08:37:42 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-31 08:38:24 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 08:38:24 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 08:38:32 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 08:38:32 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 08:38:32 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 08:38:32 - __main__ - INFO - Initialized notification services
+2026-03-31 08:38:32 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 08:38:32 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 08:38:32 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 08:39:10 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 08:39:10 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-31 08:39:51 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 08:39:51 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 08:56:36 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 08:56:36 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 08:56:36 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 08:56:36 - __main__ - INFO - Initialized notification services
+2026-03-31 08:56:36 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 08:56:36 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 08:56:36 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 08:57:22 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 08:57:22 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-31 08:58:07 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 08:58:07 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 11:52:15 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 11:52:15 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 11:52:15 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 11:52:15 - __main__ - INFO - Initialized notification services
+2026-03-31 11:52:16 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 11:52:16 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 11:52:16 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 11:53:38 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 11:53:38 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 13:28:54 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 13:28:54 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 13:28:54 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 13:28:54 - __main__ - INFO - Initialized notification services
+2026-03-31 13:28:54 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 13:28:54 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 13:28:54 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 13:30:21 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 13:30:21 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 13:32:16 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 13:32:16 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 13:32:16 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 13:32:16 - __main__ - INFO - Initialized notification services
+2026-03-31 13:32:16 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 13:32:16 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 13:32:16 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 13:33:07 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 13:33:07 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-31 13:33:40 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 13:33:40 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 13:33:47 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 13:33:47 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 13:33:47 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 13:33:47 - __main__ - INFO - Initialized notification services
+2026-03-31 13:33:48 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 13:33:48 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 13:33:48 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 13:34:54 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 13:34:54 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-31 13:35:16 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 13:35:16 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 13:36:28 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 13:36:28 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 13:36:28 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 13:36:28 - __main__ - INFO - Initialized notification services
+2026-03-31 13:36:28 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 13:36:28 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 13:36:28 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 13:37:07 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 13:37:07 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-31 13:37:49 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 13:37:49 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 16:47:19 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 16:47:19 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 16:47:19 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 16:47:19 - __main__ - INFO - Initialized notification services
+2026-03-31 16:47:19 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 16:47:19 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 16:47:19 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 16:48:04 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 16:48:04 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-31 16:48:47 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 16:48:47 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 16:49:05 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 16:49:05 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 16:49:05 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 16:49:05 - __main__ - INFO - Initialized notification services
+2026-03-31 16:49:05 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 16:49:05 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 16:49:05 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 16:50:35 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 16:50:35 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 16:56:32 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 16:56:32 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 16:56:32 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 16:56:32 - __main__ - INFO - Initialized notification services
+2026-03-31 16:56:32 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 16:56:32 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 16:56:32 - __main__ - INFO - Processing video source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 16:58:00 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 16:58:00 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:02:43 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:02:43 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:02:43 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:02:43 - __main__ - INFO - Initialized notification services
+2026-03-31 17:02:43 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:02:43 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 17:02:43 - __main__ - INFO - Processing source: data\house.png
+2026-03-31 17:02:44 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected in image! Queueing alert
+2026-03-31 17:02:44 - notification_service - ERROR - Alert error: 'NotificationService' object has no attribute 'telegram_bot'
+2026-03-31 17:02:44 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:06:05 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:06:22 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:06:22 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:06:22 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:06:22 - __main__ - INFO - Initialized notification services
+2026-03-31 17:06:22 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:06:22 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 17:07:32 - __main__ - INFO - Selected source from UI: C:\Users\Administrator\Downloads\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:07:32 - __main__ - INFO - Processing source: C:\Users\Administrator\Downloads\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:07:33 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:08:02 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:09:25 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:09:25 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:09:25 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:09:25 - __main__ - INFO - Initialized notification services
+2026-03-31 17:09:25 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:09:25 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 17:09:29 - __main__ - INFO - Selected source from UI: C:\Users\Administrator\Downloads\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:09:29 - __main__ - INFO - Processing source: C:\Users\Administrator\Downloads\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:09:30 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:10:08 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:14:07 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:14:07 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:14:07 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:14:07 - __main__ - INFO - Initialized notification services
+2026-03-31 17:14:07 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:14:07 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 17:14:12 - __main__ - INFO - Selected source from UI: C:\Users\Administrator\Downloads\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:14:12 - __main__ - INFO - Processing source: C:\Users\Administrator\Downloads\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:14:12 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:14:20 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:35:33 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:35:33 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:35:33 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:35:33 - __main__ - INFO - Initialized notification services
+2026-03-31 17:35:33 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:35:33 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 17:35:33 - __main__ - INFO - Processing source: data\house.png
+2026-03-31 17:35:33 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected in image! Queueing alert
+2026-03-31 17:35:34 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:36:14 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:36:36 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:36:36 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:36:36 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:36:36 - __main__ - INFO - Initialized notification services
+2026-03-31 17:36:36 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:36:36 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 17:36:52 - __main__ - INFO - Source selected from control panel: C:\Users\Administrator\Downloads\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:36:59 - __main__ - INFO - Processing source: C:\Users\Administrator\Downloads\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:37:00 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:37:16 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:37:25 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:37:25 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:37:25 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:37:25 - __main__ - INFO - Initialized notification services
+2026-03-31 17:37:26 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:37:26 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 17:37:38 - __main__ - INFO - Source selected from control panel: C:\Users\Administrator\Downloads\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:37:40 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\house.png
+2026-03-31 17:39:41 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\street_car_fire_ccvt.mp4
+2026-03-31 17:39:43 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\street_car_fire_ccvt.mp4
+2026-03-31 17:40:14 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 17:40:59 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 17:41:16 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 17:41:16 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:41:26 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:41:26 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:41:26 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:41:26 - __main__ - INFO - Initialized notification services
+2026-03-31 17:41:26 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:41:26 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-03-31 17:41:28 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\house.png
+2026-03-31 17:41:32 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 17:41:39 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 17:42:26 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 17:43:10 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 17:43:10 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:43:21 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:43:21 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:43:21 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:43:21 - __main__ - INFO - Initialized notification services
+2026-03-31 17:43:24 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:43:24 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 17:45:48 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:45:49 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:45:49 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected in image! Queueing alert
+2026-03-31 17:45:49 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:46:01 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:46:10 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:46:10 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:46:10 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:46:10 - __main__ - INFO - Initialized notification services
+2026-03-31 17:46:10 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:46:10 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 17:46:25 - __main__ - INFO - Source selected from control panel: 0
+2026-03-31 17:46:37 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\house.png
+2026-03-31 17:46:41 - __main__ - INFO - Source selected from control panel: 0
+2026-03-31 17:46:43 - __main__ - INFO - Processing source: 0
+2026-03-31 17:46:43 - __main__ - ERROR - Failed to open source: 0
+2026-03-31 17:46:43 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:46:54 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:46:54 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:46:54 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:46:54 - __main__ - INFO - Initialized notification services
+2026-03-31 17:46:54 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:46:54 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 17:47:05 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\house.png
+2026-03-31 17:47:06 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\house.png
+2026-03-31 17:47:06 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected in image! Queueing alert
+2026-03-31 17:47:06 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:47:19 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:47:27 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:47:27 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:47:27 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:47:27 - __main__ - INFO - Initialized notification services
+2026-03-31 17:47:27 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:47:27 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 17:47:33 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:47:34 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:47:34 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected in image! Queueing alert
+2026-03-31 17:47:34 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:47:36 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:47:43 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:47:43 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:47:43 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:47:43 - __main__ - INFO - Initialized notification services
+2026-03-31 17:47:43 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:47:43 - __main__ - INFO - Loaded detection model: best.pt
+2026-03-31 17:47:59 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\gen_fire.mp4
+2026-03-31 17:48:01 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\gen_fire.mp4
+2026-03-31 17:48:01 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 17:48:01 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Smoke Detected! Queueing alert
+2026-03-31 17:48:41 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 17:48:41 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:49:35 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:49:35 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:49:35 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:49:35 - __main__ - INFO - Initialized notification services
+2026-03-31 17:49:35 - fire_detector - ERROR - Failed to initialize fire detector: [Errno 2] No such file or directory: 'D:\\@wapple\\docs\\project\\AI-projects\\3.1\\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\\models\\best-me.pt'
+2026-03-31 17:49:35 - __main__ - CRITICAL - \U0001f6a8 Critical system failure: [Errno 2] No such file or directory: 'D:\\@wapple\\docs\\project\\AI-projects\\3.1\\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\\models\\best-me.pt'
+2026-03-31 17:49:35 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:50:23 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:50:23 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:50:23 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:50:23 - __main__ - INFO - Initialized notification services
+2026-03-31 17:50:23 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:50:23 - __main__ - INFO - Loaded detection model: best1.pt
+2026-03-31 17:50:30 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\gen_fire.mp4
+2026-03-31 17:50:31 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\gen_fire.mp4
+2026-03-31 17:50:32 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 17:50:32 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Smoke Detected! Queueing alert
+2026-03-31 17:51:14 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 17:51:14 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:51:31 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:51:31 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:51:31 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:51:31 - __main__ - INFO - Initialized notification services
+2026-03-31 17:51:31 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:51:31 - __main__ - INFO - Loaded detection model: best1.pt
+2026-03-31 17:51:46 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 17:51:47 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 17:52:26 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 17:53:06 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 17:53:06 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:53:33 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:53:33 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:53:33 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:53:33 - __main__ - INFO - Initialized notification services
+2026-03-31 17:53:33 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:53:33 - __main__ - INFO - Loaded detection model: best1.pt
+2026-03-31 17:54:25 - __main__ - INFO - User exited from startup control panel
+2026-03-31 17:54:25 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:55:32 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:55:32 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:55:32 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:55:32 - __main__ - INFO - Initialized notification services
+2026-03-31 17:55:32 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:55:32 - __main__ - INFO - Loaded detection model: best1.pt
+2026-03-31 17:55:32 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\police_car_fire_ccvt.mp4
+2026-03-31 17:56:15 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 17:56:39 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:56:39 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:56:39 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:56:39 - __main__ - INFO - Initialized notification services
+2026-03-31 17:56:39 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:56:39 - __main__ - INFO - Loaded detection model: best1.pt
+2026-03-31 17:56:54 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 17:56:54 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:57:03 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:57:13 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:57:13 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:57:13 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:57:13 - __main__ - INFO - Initialized notification services
+2026-03-31 17:57:13 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:57:13 - __main__ - INFO - Loaded detection model: best1.pt
+2026-03-31 17:57:22 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:57:26 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 17:57:26 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected in image! Queueing alert
+2026-03-31 17:57:26 - __main__ - INFO - Press any key on detection window to exit
+2026-03-31 17:57:30 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 17:57:38 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 17:57:38 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 17:57:38 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 17:57:38 - __main__ - INFO - Initialized notification services
+2026-03-31 17:57:38 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 17:57:38 - __main__ - INFO - Loaded detection model: best1.pt
+2026-03-31 17:57:54 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\street_car_fire_ccvt.mp4
+2026-03-31 17:57:57 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\street_car_fire_ccvt.mp4
+2026-03-31 17:58:26 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 17:59:11 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 17:59:21 - __main__ - INFO - \u2705 Video processing completed
+2026-03-31 17:59:21 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 18:01:52 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 18:01:52 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 18:01:52 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 18:01:52 - __main__ - INFO - Initialized notification services
+2026-03-31 18:01:52 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 18:01:52 - __main__ - INFO - Loaded detection model: best1.pt
+2026-03-31 18:02:00 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 18:02:02 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-03-31 18:02:02 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected in image! Queueing alert
+2026-03-31 18:02:02 - __main__ - INFO - Close window (X) to return UI, or press q to quit run
+2026-03-31 18:02:08 - __main__ - INFO - Detection window closed. Returning to startup UI
+2026-03-31 18:02:28 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\house.png
+2026-03-31 18:02:31 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\data\house.png
+2026-03-31 18:02:31 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected in image! Queueing alert
+2026-03-31 18:02:31 - __main__ - INFO - Close window (X) to return UI, or press q to quit run
+2026-03-31 18:02:39 - __main__ - INFO - Detection window closed. Returning to startup UI
+2026-03-31 18:03:23 - __main__ - INFO - User exited from startup control panel
+2026-03-31 18:03:23 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 18:04:13 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-03-31 18:04:13 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 18:04:13 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 18:04:13 - __main__ - INFO - Initialized notification services
+2026-03-31 18:04:13 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 18:04:13 - __main__ - INFO - Loaded detection model: best1.pt
+2026-03-31 18:04:22 - __main__ - INFO - User exited from startup control panel
+2026-03-31 18:04:22 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-03-31 18:29:30 - fire_detector - INFO - Fire detector initialized successfully
+2026-03-31 18:29:30 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-03-31 18:29:30 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-03-31 18:29:30 - probe - INFO - Processing source: ..\data\police_car_fire_ccvt.mp4
+2026-03-31 18:30:14 - probe - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-03-31 18:30:58 - probe - INFO - \u2705 Video processing completed
+2026-03-31 18:30:58 - notification_service - ERROR - Cleanup error: 'NoneType' object is not callable
+2026-04-01 17:04:50 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:04:50 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:04:50 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:04:50 - __main__ - INFO - Initialized notification services
+2026-04-01 17:04:50 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:04:50 - __main__ - INFO - Loaded detection model: best1.pt
+2026-04-01 17:06:30 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:06:32 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:07:23 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:07:52 - __main__ - INFO - Detection window closed. Returning to startup UI
+2026-04-01 17:07:55 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:07:55 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:08:26 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:08:26 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:08:26 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:08:26 - __main__ - INFO - Initialized notification services
+2026-04-01 17:08:26 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:08:26 - __main__ - INFO - Loaded detection model: best2.pt
+2026-04-01 17:08:35 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:08:38 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:08:47 - __main__ - INFO - Detection window closed. Returning to startup UI
+2026-04-01 17:09:08 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:09:08 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:09:35 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:09:35 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:09:35 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:09:35 - __main__ - INFO - Initialized notification services
+2026-04-01 17:09:35 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:09:35 - __main__ - INFO - Loaded detection model: best2.pt
+2026-04-01 17:09:45 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:09:47 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:10:12 - __main__ - INFO - Detection window closed. Returning to startup UI
+2026-04-01 17:10:26 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-04-01 17:10:32 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\ChatGPT Image Mar 28, 2026, 07_14_17 PM.png
+2026-04-01 17:10:32 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected in image! Queueing alert
+2026-04-01 17:10:32 - __main__ - INFO - Close window (X) to return UI, or press q to quit run
+2026-04-01 17:10:52 - __main__ - INFO - Detection window closed. Returning to startup UI
+2026-04-01 17:11:22 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:11:22 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:11:30 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:11:30 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:11:30 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:11:30 - __main__ - INFO - Initialized notification services
+2026-04-01 17:11:30 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:11:30 - __main__ - INFO - Loaded detection model: best2.pt
+2026-04-01 17:11:40 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:11:41 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:11:54 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:12:26 - __main__ - INFO - \u2705 Video processing completed
+2026-04-01 17:12:26 - __main__ - INFO - Video completed. Closing detection window and returning to startup UI
+2026-04-01 17:12:35 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:12:35 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:16:21 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:16:21 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:16:21 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:16:21 - __main__ - INFO - Initialized notification services
+2026-04-01 17:16:22 - fire_detector - ERROR - Failed to initialize fire detector: [Errno 2] No such file or directory: 'D:\\@wapple\\docs\\project\\AI-projects\\3.1\\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\\models\\best_nano_11.pt'
+2026-04-01 17:16:22 - __main__ - CRITICAL - \U0001f6a8 Critical system failure: [Errno 2] No such file or directory: 'D:\\@wapple\\docs\\project\\AI-projects\\3.1\\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\\models\\best_nano_11.pt'
+2026-04-01 17:16:22 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:16:49 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:16:49 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:16:49 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:16:49 - __main__ - INFO - Initialized notification services
+2026-04-01 17:16:49 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:16:49 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-01 17:16:57 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:16:58 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:17:09 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:17:52 - __main__ - INFO - \u2705 Video processing completed
+2026-04-01 17:17:52 - __main__ - INFO - Video completed. Closing detection window and returning to startup UI
+2026-04-01 17:18:01 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:18:03 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:18:57 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:19:42 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:19:50 - __main__ - INFO - \u2705 Video processing completed
+2026-04-01 17:19:50 - __main__ - INFO - Video completed. Closing detection window and returning to startup UI
+2026-04-01 17:19:54 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:19:54 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:20:11 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:20:11 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:20:11 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:20:11 - __main__ - INFO - Initialized notification services
+2026-04-01 17:20:11 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:20:11 - __main__ - INFO - Loaded detection model: best2.pt
+2026-04-01 17:20:19 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:20:21 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:21:44 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:21:47 - __main__ - INFO - \u2705 Video processing completed
+2026-04-01 17:21:47 - __main__ - INFO - Video completed. Closing detection window and returning to startup UI
+2026-04-01 17:21:56 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:21:56 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:22:09 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:22:09 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:22:09 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:22:09 - __main__ - INFO - Initialized notification services
+2026-04-01 17:22:09 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:22:09 - __main__ - INFO - Loaded detection model: best.pt
+2026-04-01 17:22:18 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:22:19 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:23:06 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:23:52 - __main__ - INFO - \u2705 Video processing completed
+2026-04-01 17:23:52 - __main__ - INFO - Video completed. Closing detection window and returning to startup UI
+2026-04-01 17:23:56 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:23:56 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:24:16 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:24:16 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:24:16 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:24:16 - __main__ - INFO - Initialized notification services
+2026-04-01 17:24:16 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:24:16 - __main__ - INFO - Loaded detection model: best1.pt
+2026-04-01 17:24:26 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:24:27 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-01 17:25:13 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:25:54 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:26:08 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:26:08 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:26:08 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:26:08 - __main__ - INFO - Initialized notification services
+2026-04-01 17:26:08 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:26:08 - __main__ - INFO - Loaded detection model: best1.pt
+2026-04-01 17:26:20 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\street_car_fire_ccvt.mp4
+2026-04-01 17:26:21 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\street_car_fire_ccvt.mp4
+2026-04-01 17:26:49 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:27:32 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:27:39 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:27:39 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:27:39 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:27:39 - __main__ - INFO - Initialized notification services
+2026-04-01 17:27:39 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:27:39 - __main__ - INFO - Loaded detection model: best1.pt
+2026-04-01 17:27:47 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:27:48 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:27:49 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:27:49 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Smoke Detected! Queueing alert
+2026-04-01 17:28:35 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:28:39 - __main__ - INFO - \u2705 Video processing completed
+2026-04-01 17:28:39 - __main__ - INFO - Video completed. Closing detection window and returning to startup UI
+2026-04-01 17:28:46 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:28:46 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:28:58 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:28:58 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:28:58 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:28:58 - __main__ - INFO - Initialized notification services
+2026-04-01 17:28:58 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:28:58 - __main__ - INFO - Loaded detection model: best2.pt
+2026-04-01 17:29:04 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:29:06 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:29:33 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:30:00 - __main__ - INFO - \u2705 Video processing completed
+2026-04-01 17:30:00 - __main__ - INFO - Video completed. Closing detection window and returning to startup UI
+2026-04-01 17:30:05 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:30:05 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-01 17:31:17 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-01 17:31:17 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-01 17:31:17 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-01 17:31:17 - __main__ - INFO - Initialized notification services
+2026-04-01 17:31:17 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-01 17:31:17 - __main__ - INFO - Loaded detection model: last.pt
+2026-04-01 17:31:26 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:31:28 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\gen_fire.mp4
+2026-04-01 17:31:42 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-01 17:32:19 - __main__ - INFO - \u2705 Video processing completed
+2026-04-01 17:32:19 - __main__ - INFO - Video completed. Closing detection window and returning to startup UI
+2026-04-01 17:32:32 - __main__ - INFO - User exited from startup control panel
+2026-04-01 17:32:32 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 09:42:10 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 09:42:10 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 09:42:10 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 09:42:10 - __main__ - INFO - Initialized notification services
+2026-04-06 09:42:10 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 09:42:10 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 09:42:25 - __main__ - INFO - Source selected from control panel: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-06 09:42:30 - __main__ - INFO - Processing source: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy\dist_fixed\FlareGuard_fixed\data\police_car_fire_ccvt.mp4
+2026-04-06 09:42:55 - __main__ - WARNING - \U0001f426\u200d\U0001f525 Fire Detected! Queueing alert
+2026-04-06 09:43:18 - __main__ - INFO - \u2705 Video processing completed
+2026-04-06 09:43:18 - __main__ - INFO - Video completed. Closing detection window and returning to startup UI
+2026-04-06 09:43:18 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 10:08:46 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 10:08:46 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 10:08:46 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 10:08:46 - __main__ - INFO - Initialized notification services
+2026-04-06 10:08:46 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 10:08:46 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 10:09:38 - __main__ - WARNING - Cam 1: Fire detected — alerting
+2026-04-06 10:10:12 - __main__ - WARNING - Cam 4: Fire detected — alerting
+2026-04-06 10:10:23 - __main__ - WARNING - Cam 1: Fire detected — alerting
+2026-04-06 10:10:35 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 10:12:38 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 10:12:38 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 10:12:38 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 10:12:38 - __main__ - INFO - Initialized notification services
+2026-04-06 10:12:39 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 10:12:39 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 10:13:35 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 10:16:47 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 10:16:47 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 10:16:47 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 10:16:47 - __main__ - INFO - Initialized notification services
+2026-04-06 10:16:47 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 10:16:47 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 10:20:04 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 10:20:13 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 10:20:13 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 10:20:13 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 10:20:13 - __main__ - INFO - Initialized notification services
+2026-04-06 10:20:13 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 10:20:13 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 10:21:14 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 10:23:23 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 10:23:23 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 10:23:23 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 10:23:23 - __main__ - INFO - Initialized notification services
+2026-04-06 10:23:23 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 10:23:23 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 10:26:05 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 10:43:10 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 10:43:10 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 10:43:10 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 10:43:10 - __main__ - INFO - Initialized notification services
+2026-04-06 10:43:10 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 10:43:10 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 10:44:19 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 10:47:58 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 10:47:58 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 10:47:58 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 10:47:58 - __main__ - INFO - Initialized notification services
+2026-04-06 10:47:58 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 10:47:58 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 10:48:16 - __main__ - WARNING - Cam 1: Fire detected — alerting
+2026-04-06 10:48:40 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 10:48:48 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 10:48:48 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 10:48:48 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 10:48:48 - __main__ - INFO - Initialized notification services
+2026-04-06 10:48:48 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 10:48:48 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 11:04:22 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 11:05:27 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 11:05:27 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 11:05:27 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 11:05:27 - __main__ - INFO - Initialized notification services
+2026-04-06 11:05:27 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 11:05:27 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 11:08:31 - __main__ - WARNING - Cam 3: Fire detected — alerting
+2026-04-06 11:08:45 - __main__ - WARNING - Cam 2: Fire detected — alerting
+2026-04-06 11:09:17 - __main__ - WARNING - Cam 3: Fire detected — alerting
+2026-04-06 11:09:30 - __main__ - WARNING - Cam 2: Fire detected — alerting
+2026-04-06 11:10:04 - __main__ - WARNING - Cam 3: Fire detected — alerting
+2026-04-06 11:10:15 - __main__ - WARNING - Cam 2: Fire detected — alerting
+2026-04-06 11:11:37 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 11:22:00 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 11:22:00 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 11:22:00 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 11:22:00 - __main__ - INFO - Initialized notification services
+2026-04-06 11:22:00 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 11:22:00 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 11:22:37 - __main__ - WARNING - Cam 2: Fire detected — alerting
+2026-04-06 11:22:49 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 11:24:23 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 11:24:23 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 11:24:23 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 11:24:23 - __main__ - INFO - Initialized notification services
+2026-04-06 11:24:23 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 11:24:23 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 11:25:22 - __main__ - WARNING - Cam 2: Fire detected — alerting
+2026-04-06 11:25:29 - __main__ - WARNING - Cam 3: Fire detected — alerting
+2026-04-06 11:25:45 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-06 14:33:56 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-06 14:33:56 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-06 14:33:56 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-06 14:33:56 - __main__ - INFO - Initialized notification services
+2026-04-06 14:33:56 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-06 14:33:56 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-06 14:34:29 - __main__ - WARNING - Cam 3: Fire detected — alerting
+2026-04-06 14:34:35 - __main__ - WARNING - Cam 4: Fire detected — alerting
+2026-04-06 14:35:31 - __main__ - WARNING - Cam 4: Fire detected — alerting
+2026-04-06 14:39:21 - __main__ - WARNING - Cam 2: Fire detected — alerting
+2026-04-06 14:41:09 - __main__ - WARNING - Cam 2: Fire detected — alerting
+2026-04-06 14:42:00 - __main__ - WARNING - Cam 2: Fire detected — alerting
+2026-04-06 15:52:55 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-07 12:22:09 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 12:22:09 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 12:22:09 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 12:22:09 - __main__ - INFO - Initialized notification services
+2026-04-07 12:22:09 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 12:22:09 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 12:23:25 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-07 12:24:16 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 12:24:16 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 12:24:16 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 12:24:16 - __main__ - INFO - Initialized notification services
+2026-04-07 12:24:16 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 12:24:16 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 12:24:48 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-07 12:25:39 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 12:25:39 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 12:25:39 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 12:25:39 - __main__ - INFO - Initialized notification services
+2026-04-07 12:25:39 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 12:25:39 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 12:25:55 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-07 14:44:56 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 14:44:56 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 14:44:56 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 14:44:56 - __main__ - INFO - Initialized notification services
+2026-04-07 14:44:57 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 14:44:57 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 14:44:57 - __main__ - INFO - Auto-loaded 4 default camera videos
+2026-04-07 14:45:14 - __main__ - WARNING - Cam 4: Fire detected — alerting
+2026-04-07 14:45:17 - __main__ - WARNING - Cam 3: Fire detected — alerting
+2026-04-07 14:45:46 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-07 14:48:08 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 14:48:08 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 14:48:08 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 14:48:08 - __main__ - INFO - Initialized notification services
+2026-04-07 14:48:08 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 14:48:08 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 14:48:38 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-07 14:49:46 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 14:49:46 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 14:49:46 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 14:49:46 - __main__ - INFO - Initialized notification services
+2026-04-07 14:49:46 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 14:49:46 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 14:49:47 - __main__ - INFO - Auto-loaded 4 default camera videos
+2026-04-07 14:53:34 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 14:53:34 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 14:53:34 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 14:53:34 - __main__ - INFO - Initialized notification services
+2026-04-07 14:53:35 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 14:53:35 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 14:53:35 - __main__ - INFO - Auto-loaded 4 default camera videos
+2026-04-07 14:54:00 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-07 17:41:22 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 17:41:22 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 17:41:22 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 17:41:22 - __main__ - INFO - Initialized notification services
+2026-04-07 17:41:22 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 17:41:22 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 17:41:23 - __main__ - INFO - Auto-loaded 4 startup videos from D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy: 1.mp4, 2.mp4, 3.mp4, 4.mp4
+2026-04-07 17:41:41 - __main__ - WARNING - Cam 4: Fire detected — alerting
+2026-04-07 17:41:44 - __main__ - WARNING - Cam 3: Fire detected — alerting
+2026-04-07 17:42:12 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-07 18:04:24 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 18:04:24 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 18:04:24 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 18:04:24 - __main__ - INFO - Initialized notification services
+2026-04-07 18:04:24 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 18:04:24 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 18:04:24 - __main__ - WARNING - No startup videos found in exe folder: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy
+2026-04-07 18:04:38 - __main__ - INFO - \U0001f6d1 System shutdown complete
+2026-04-07 18:54:47 - __main__ - INFO - \U0001f680 Starting Fire Detection System
+2026-04-07 18:54:47 - notification_service - WARNING - WhatsApp alerts disabled: Missing credentials
+2026-04-07 18:54:47 - notification_service - INFO - Telegram alerts disabled: Missing token
+2026-04-07 18:54:47 - __main__ - INFO - Initialized notification services
+2026-04-07 18:54:47 - fire_detector - INFO - Fire detector initialized successfully
+2026-04-07 18:54:47 - __main__ - INFO - Loaded detection model: best_nano_111.pt
+2026-04-07 18:54:48 - __main__ - WARNING - No startup videos found in exe folder: D:\@wapple\docs\project\AI-projects\3.1\Real-Time-Smoke-Fire-Detection-YOLO11 - Copy
+2026-04-07 18:54:53 - __main__ - INFO - \U0001f6d1 System shutdown complete

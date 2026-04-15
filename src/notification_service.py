@@ -57,6 +57,7 @@ class NotificationService:
                 logger.error(f"Telegram setup failed: {e}")
                 self.telegram_bot = None
         else:
+            self.telegram_bot = None
             logger.info("Telegram alerts disabled: Missing token")
 
 

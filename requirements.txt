@@ -1,6 +1,7 @@
 ultralytics
 cvzone
 opencv-python
+Pillow
 telegram
 requests
 cryptography

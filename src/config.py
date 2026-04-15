@@ -2,9 +2,18 @@ import os
 from dotenv import load_dotenv
 import logging
 from pathlib import Path
+import sys
 
-PROJECT_ROOT = Path(__file__).parent.parent
-ENV = PROJECT_ROOT / '.env'
+if getattr(sys, "frozen", False):
+    APP_ROOT = Path(sys.executable).resolve().parent
+    INTERNAL_ROOT = APP_ROOT / "_internal"
+    RESOURCE_ROOT = INTERNAL_ROOT if INTERNAL_ROOT.exists() else APP_ROOT
+else:
+    APP_ROOT = Path(__file__).parent.parent
+    RESOURCE_ROOT = APP_ROOT
+
+PROJECT_ROOT = APP_ROOT
+ENV = APP_ROOT / '.env'
 load_dotenv(ENV, override=True)
 
 
@@ -34,10 +43,10 @@ class Config:
     RECEIVER_WHATSAPP_NUMBER = os.getenv('RECEIVER_WHATSAPP_NUMBER')
     IMGUR_CLIENT_ID = os.getenv('IMGUR_CLIENT_ID')
 
-    PROJECT_ROOT = Path(__file__).parent.parent
-    MODEL_PATH = PROJECT_ROOT / 'models' / 'best_nano_111.pt'
-    VIDEO_SOURCE = PROJECT_ROOT / 'data' / 'police_car_fire_ccvt.mp4'
-    DETECTED_FIRES_DIR = PROJECT_ROOT / 'detected_fires'
+    PROJECT_ROOT = APP_ROOT
+    MODEL_PATH = RESOURCE_ROOT / 'models' / 'best_nano_111.pt'
+    VIDEO_SOURCE = RESOURCE_ROOT / 'data' / 'police_car_fire_ccvt.mp4'
+    DETECTED_FIRES_DIR = APP_ROOT / 'detected_fires'
 
     ALERT_COOLDOWN = 45  # Seconds between alerts
 
